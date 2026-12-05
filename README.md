@@ -21,7 +21,13 @@ I'm a B.Sc. IT student passionate about technology, programming and web developm
 - 🎨 Work with HTML, CSS, JavaScript and WordPress.
 - 💡 Explore different programming languages.
 - 🚀 Build practical projects and improve my coding skills.
+- 🎨 Explore graphic design and creative designing.
 
+## 🎓 Education & Certifications
+
+- 🎓 B.Sc. Information Technology (TY B.Sc. IT)
+- 🎨 Graphic Designing – Completed Course Certificate
+  
 ## 📚 Currently Learning
 
 - Advanced Web Development
@@ -43,7 +49,6 @@ I'm a B.Sc. IT student passionate about technology, programming and web developm
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 </p>
-
 ---
 
 ## 📂 Featured Projects
@@ -53,21 +58,31 @@ I'm a B.Sc. IT student passionate about technology, programming and web developm
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ShivaShankar-17&show_icons=true&theme=tokyonight&hide_border=true" width="90%"/>
-
-</div>
-
----
-
 ## 🏆 GitHub Profile
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/Visit_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShivaShankar-17)
+
+</div>
+
+---
+
+## 🌍 Connect With Me
+
+<div align="center">
+
+<a href="https://www.instagram.com/shiva_17___?avpt=cGtyOXl4Z3BpM2lt">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/shivas17">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:shivashankar171105@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
