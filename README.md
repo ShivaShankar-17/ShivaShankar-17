@@ -49,6 +49,7 @@ I'm a B.Sc. IT student passionate about technology, programming and web developm
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 </p>
+
 ---
 
 ## 📂 Featured Projects
@@ -68,23 +69,23 @@ I'm a B.Sc. IT student passionate about technology, programming and web developm
 
 ---
 
+
 ## 🌍 Connect With Me
 
 <div align="center">
 
-<a href="https://www.instagram.com/shiva_17___?avpt=cGtyOXl4Z3BpM2lt">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<a href="https://www.instagram.com/shiva_17___?avpt=cGtyOXl4Z3BpM2lt" style="text-decoration:none;">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
-
-<a href="https://www.linkedin.com/in/shivas17">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/shivas17" style="text-decoration:none;">
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
-<a href="mailto:shivashankar171105@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:shivashankar171105@gmail.com" style="text-decoration:none;">
+<img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 </div>
+
 
 ---
 
