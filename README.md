@@ -25,7 +25,7 @@ I'm a B.Sc. IT student passionate about technology, programming and web developm
 
 ## 🎓 Education & Certifications
 
-- 🎓 B.Sc. Information Technology (TY B.Sc. IT)
+- 🎓 B.Sc. Information Technology
 - 🎨 Graphic Designing – Completed Course Certificate
   
 ## 📚 Currently Learning
